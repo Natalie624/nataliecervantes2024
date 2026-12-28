@@ -64,7 +64,7 @@ export default function Home() {
             </p>
 
             {/* Desktop / Tablet Button Row */}
-            <div className="hidden md:flex gap-5 mt-4 self-center">
+            <div className="hidden md:flex gap-5 mt-4 self-start">
               <Link
                 href="/resources"
                 className="rounded-[20px] group bg-blue-500 hover:bg-blue-400 px-4 py-2 text-base text-white min-w-[140px] flex items-center justify-center"
