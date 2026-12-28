@@ -8,10 +8,10 @@ import Image from "next/image";
 import Link from "next/link";
 import CalendlyButton from "@/components/CalendlyButton";
 import HomepageSection from "@/components/HomepageSection";
-import { getHomepageSections } from "../app/utils/contentful";
+import { getHomepageSections } from "@/lib/content";
 
-export default async function Home() {
-  const sections = await getHomepageSections();
+export default function Home() {
+  const sections = getHomepageSections();
 
   return (
     <main className="relative">
@@ -31,12 +31,6 @@ export default async function Home() {
             className="rounded-[20px] group bg-blue-500 px-5 py-3 text-lg text-white max-w-[200px] w-full flex items-center justify-center"
           >
             Skills
-          </Link>
-          <Link
-            href="/blogs"
-            className="rounded-[20px] group bg-blue-500 px-5 py-3 text-lg text-white max-w-[200px] w-full flex items-center justify-center"
-          >
-            Blog
           </Link>
           <CalendlyButton
             label="Book a Call"
@@ -83,12 +77,6 @@ export default async function Home() {
               >
                 Skills
               </Link>
-              <Link
-                href="/blogs"
-                className="rounded-[20px] group bg-blue-500 hover:bg-blue-400 px-4 py-2 text-base text-white min-w-[140px] flex items-center justify-center"
-              >
-                Blog
-              </Link>
               <CalendlyButton
                 label="Book a Call"
                 className="rounded-[20px] group bg-blue-500 hover:bg-blue-400 px-4 py-2 text-base text-white min-w-[140px] flex items-center justify-center"
@@ -101,7 +89,7 @@ export default async function Home() {
       {/* Sections below — each renders its own bg-zinc-950 */}
       <div className="relative z-0 w-full">
         {sections.map((s, idx) => (
-          <HomepageSection key={`${s.header}-${idx}`} section={s} index={idx} />
+          <HomepageSection key={`${s.title}-${idx}`} section={s} />
         ))}
       </div>
     </main>

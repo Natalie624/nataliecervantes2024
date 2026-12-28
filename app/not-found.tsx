@@ -34,11 +34,11 @@ export default function NotFound() {
           </Link>
 
           <Link
-            href="/blogs"
+            href="/resources"
             className="w-full sm:w-auto inline-flex items-center justify-center rounded-2xl px-5 py-3 font-semibold bg-white/10 hover:bg-white/15 backdrop-blur-sm ring-1 ring-white/15 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-cyan-500 focus:ring-offset-violet-950 transition"
-            aria-label="Read the blog"
+            aria-label="Browse resources"
           >
-            Read the Blog
+            Browse Resources
           </Link>
         </div>
 

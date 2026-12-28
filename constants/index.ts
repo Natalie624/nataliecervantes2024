@@ -1,4 +1,4 @@
-import { RxStack, RxFileText, RxArchive, RxRocket, RxReader } from "react-icons/rx";
+import { RxStack, RxRocket } from "react-icons/rx";
 //see https://react-icons.github.io/react-icons/icons/rx/ for all icons
 
 export const SkillData = [
@@ -100,16 +100,6 @@ export const NavLinks = [
     name: "/my-skills",
     icon: RxStack,
     link: "/my-skills",
-  },
-  {
-    name: "/blogs",
-    icon: RxReader,
-    link: "/blogs",
-  },
-  {
-    name: "/blogs/archive",
-    icon: RxArchive,
-    link: "/blogs/archive",
   },
   {
     name: "/resources",
