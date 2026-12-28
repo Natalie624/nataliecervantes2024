@@ -11,7 +11,7 @@ There is no CMS: all content lives in this repo and is edited here (often by Cla
 | Homepage sections below the hero | `content/home/*.md` — one file per section, shown in filename order (`01-…`, `02-…`) |
 | Privacy Policy / Terms of Service | `content/legal/privacy-policy.md`, `content/legal/terms-of-service.md` |
 | Resources page cards | `content/resources.ts`; the PDFs are in `public/resources/` |
-| Skills page ("Automating the Brain of Product Management") | text in `content/skills.ts`; illustrations in `components/skills/ConceptGraphics.tsx` |
+| AI Playbook page (`/ai-playbook`, "Automating the Brain of Product Management") | text in `content/ai-playbook.ts`; illustrations in `components/ai-playbook/ConceptGraphics.tsx` |
 | Nav links | `constants/index.ts` (`NavLinks`) |
 
 `lib/content.ts` reads the Markdown files at build time. Pages never read files directly.
@@ -40,3 +40,4 @@ There is no CMS: all content lives in this repo and is edited here (often by Cla
 
 - Dec 2026: moved off Contentful. A full export (including the retired blog posts) is kept
   outside the repo. `/blogs/*` redirects to `/` (see `next.config.mjs`).
+- Dec 2026: the Skills page became the AI Playbook; `/my-skills` redirects to `/ai-playbook`.

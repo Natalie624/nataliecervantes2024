@@ -1,21 +1,21 @@
-// content/skills.ts — the Skills page: "Automating the brain of product management".
+// content/ai-playbook.ts — the AI Playbook page: "Automating the brain of product management".
 // Each step is one card in the carousel, in order. `graphic` picks the illustration
-// from components/skills/ConceptGraphics.tsx.
+// from components/ai-playbook/ConceptGraphics.tsx.
 
-export type SkillStep = {
+export type PlaybookStep = {
   graphic: 'signals' | 'requirements' | 'living-prd' | 'judgment' | 'roadmap' | 'agents';
   title: string;
   body: string;
 };
 
-export const skillsIntro = {
+export const playbookIntro = {
   heading: { before: 'Automating the', highlight: 'Brain', after: 'of Product Management' },
   subheading: 'AI holds the context. I make the calls.',
   description:
     'Product knowledge shouldn’t live in one person’s head. Here’s how I take an idea from first signal to shipped code, with AI doing the heavy lifting and people making the decisions.',
 };
 
-export const skillSteps: SkillStep[] = [
+export const playbookSteps: PlaybookStep[] = [
   {
     graphic: 'signals',
     title: 'Capture every signal',

@@ -5,6 +5,8 @@ const nextConfig = {
     return [
       { source: '/blogs', destination: '/', permanent: true },
       { source: '/blogs/:path*', destination: '/', permanent: true },
+      // The Skills page became the AI Playbook in Dec 2026.
+      { source: '/my-skills', destination: '/ai-playbook', permanent: true },
     ];
   },
 };

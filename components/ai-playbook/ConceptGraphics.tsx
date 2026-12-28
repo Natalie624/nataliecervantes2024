@@ -1,7 +1,7 @@
-// components/skills/ConceptGraphics.tsx — line illustrations for the Skills page steps.
+// components/ai-playbook/ConceptGraphics.tsx — line illustrations for the AI Playbook steps.
 // Decorative only (aria-hidden): each card's title and text carry the meaning.
 
-import type { SkillStep } from '@/content/skills';
+import type { PlaybookStep } from '@/content/ai-playbook';
 
 const PURPLE = '#a855f7';
 const CYAN = '#06b6d4';
@@ -214,7 +214,7 @@ function Agents() {
   );
 }
 
-const graphics: Record<SkillStep['graphic'], () => React.JSX.Element> = {
+const graphics: Record<PlaybookStep['graphic'], () => React.JSX.Element> = {
   signals: Signals,
   requirements: Requirements,
   'living-prd': LivingPrd,
@@ -223,7 +223,7 @@ const graphics: Record<SkillStep['graphic'], () => React.JSX.Element> = {
   agents: Agents,
 };
 
-export default function ConceptGraphic({ name }: { name: SkillStep['graphic'] }) {
+export default function ConceptGraphic({ name }: { name: PlaybookStep['graphic'] }) {
   const Graphic = graphics[name];
   return <Graphic />;
 }

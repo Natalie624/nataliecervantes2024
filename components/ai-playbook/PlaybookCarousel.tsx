@@ -1,6 +1,6 @@
 'use client';
 
-// components/skills/SkillsCarousel.tsx — stepped carousel of the "automating the brain" steps.
+// components/ai-playbook/PlaybookCarousel.tsx — stepped carousel of the "automating the brain" steps.
 // Autoplays one step at a time; pauses on hover and stays still if the visitor prefers reduced motion.
 
 import { useEffect, useState } from 'react';
@@ -9,13 +9,13 @@ import type { Swiper as SwiperInstance } from 'swiper';
 import { A11y, Autoplay, Keyboard } from 'swiper/modules';
 import 'swiper/css';
 import { RxChevronLeft, RxChevronRight } from 'react-icons/rx';
-import ConceptGraphic from '@/components/skills/ConceptGraphics';
-import type { SkillStep } from '@/content/skills';
+import ConceptGraphic from '@/components/ai-playbook/ConceptGraphics';
+import type { PlaybookStep } from '@/content/ai-playbook';
 
 const navButton =
   'h-11 w-11 rounded-full bg-white/5 ring-1 ring-white/15 text-white flex items-center justify-center hover:bg-white/10 focus:outline-none focus-visible:ring-2 focus-visible:ring-cyan-500 transition';
 
-export default function SkillsCarousel({ steps }: { steps: SkillStep[] }) {
+export default function PlaybookCarousel({ steps }: { steps: PlaybookStep[] }) {
   const [swiper, setSwiper] = useState<SwiperInstance | null>(null);
   const [active, setActive] = useState(0);
 

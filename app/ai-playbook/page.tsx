@@ -1,17 +1,17 @@
-// app/my-skills/page.tsx — "Automating the brain of product management".
-// Text lives in content/skills.ts; graphics in components/skills/ConceptGraphics.tsx.
+// app/ai-playbook/page.tsx — "Automating the brain of product management".
+// Text lives in content/ai-playbook.ts; graphics in components/ai-playbook/ConceptGraphics.tsx.
 
 import type { Metadata } from 'next';
-import SkillsCarousel from '@/components/skills/SkillsCarousel';
-import { skillSteps, skillsIntro } from '@/content/skills';
+import PlaybookCarousel from '@/components/ai-playbook/PlaybookCarousel';
+import { playbookIntro, playbookSteps } from '@/content/ai-playbook';
 
 export const metadata: Metadata = {
-  title: 'Automating the Brain of Product Management | Natalie Cervantes',
-  description: skillsIntro.description,
+  title: 'AI Playbook: Automating the Brain of Product Management | Natalie Cervantes',
+  description: playbookIntro.description,
 };
 
-export default function SkillsPage() {
-  const { heading, subheading, description } = skillsIntro;
+export default function AIPlaybookPage() {
+  const { heading, subheading, description } = playbookIntro;
 
   return (
     <main className="min-h-screen w-full bg-violet-950 pt-[130px] pb-16 flex items-center">
@@ -28,7 +28,7 @@ export default function SkillsPage() {
           <p className="max-w-3xl text-gray-400 text-[17px] md:text-[19px]">{description}</p>
         </header>
 
-        <SkillsCarousel steps={skillSteps} />
+        <PlaybookCarousel steps={playbookSteps} />
       </div>
     </main>
   );
