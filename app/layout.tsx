@@ -9,8 +9,16 @@ import Analytics from "@/components/Analytics";
 const inter = Inter({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  title: "Natalie Cervantes | Product Leader",
-  description: "Product leader helping ambitious teams go from scrappy to scaled.",
+  metadataBase: new URL("https://nataliecervantes.com"),
+  title: "Natalie Cervantes | Technical Product Leader, AI Platforms",
+  description: "Technical product leader with 18 years in product and engineering, leading product strategy, product teams and the AI systems that keep pace with engineering.",
+  openGraph: {
+    title: "Natalie Cervantes | Technical Product Leader, AI Platforms",
+    description: "Technical product leader with 18 years in product and engineering, leading product strategy, product teams and the AI systems that keep pace with engineering.",
+    url: "/",
+    siteName: "Natalie Cervantes",
+    type: "website",
+  },
   icons: {
     icon: "/favicon-nc.ico",
   }

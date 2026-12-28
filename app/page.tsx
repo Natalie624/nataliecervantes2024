@@ -54,13 +54,13 @@ export default function Home() {
           <div className="flex flex-col gap-5 z-[10] w-full max-w-[750px] px-6 md:px-20 text-left justify-center translate-y-[-60px] sm:translate-y-[-40px] md:translate-y-0 transition-all duration-300">
 
             <h1 className="text-[34px] md:text-[50px] text-white font-semibold leading-tight">
-              Supporting Leaders
+              Product Leadership
             </h1>
             <h2 className="text-[34px] md:text-[50px] font-semibold text-transparent bg-clip-text bg-gradient-to-r from-purple-500 to-cyan-500 leading-tight">
-              Empowering Teams
+              for the AI Era
             </h2>
             <p className="text-gray-200 md:block">
-              Hi! I&apos;m Natalie, I help ambitious teams go from scrappy to scaled by building the product discipline, processes, and culture that create the foundations needed for success.
+              Hi, I&apos;m Natalie, a technical product leader with 18 years on both sides of product and engineering. I set product strategy, lead product teams, and build the AI systems that keep product moving as fast as engineers now ship.
             </p>
 
             {/* Desktop / Tablet Button Row */}

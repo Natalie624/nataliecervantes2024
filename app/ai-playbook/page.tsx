@@ -5,9 +5,12 @@ import type { Metadata } from 'next';
 import PlaybookCarousel from '@/components/ai-playbook/PlaybookCarousel';
 import { playbookIntro, playbookSteps } from '@/content/ai-playbook';
 
+const title = 'AI Playbook: Automating the Brain of Product Management | Natalie Cervantes';
+
 export const metadata: Metadata = {
-  title: 'AI Playbook: Automating the Brain of Product Management | Natalie Cervantes',
+  title,
   description: playbookIntro.description,
+  openGraph: { title, description: playbookIntro.description, url: '/ai-playbook', siteName: 'Natalie Cervantes', type: 'website' },
 };
 
 export default function AIPlaybookPage() {
