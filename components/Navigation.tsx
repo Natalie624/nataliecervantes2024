@@ -30,19 +30,34 @@ const Navigation = () => {
 
 
   return (
-   <>
-        {isRouting && <Transition />}
+    <>
+      {isRouting && <Transition />}
 
-            {NavLinks.map((nav) => (
-                <Link
-                    key={nav.name}
-                    href={nav.link}
-                    aria-label={nav.name}
-                >
-                    <nav.icon className={`w-[24px] h-[24px] ${path === nav.name ? "text-purple-800" : "text-white"}`}/>
-                </Link>
-                ))}
-
+      <nav aria-label="Main" className="flex items-center gap-1 sm:gap-2">
+        {NavLinks.map((nav) => {
+          // Current page: exact match, or a sub-page of this section.
+          const isActive = path === nav.link || path.startsWith(`${nav.link}/`)
+          return (
+            <Link
+              key={nav.name}
+              href={nav.link}
+              aria-current={isActive ? "page" : undefined}
+              className={`group relative flex items-center gap-2 rounded-lg px-3 py-2 text-[15px] font-medium transition-colors
+                focus:outline-none focus-visible:ring-2 focus-visible:ring-cyan-400 focus-visible:ring-offset-2 focus-visible:ring-offset-violet-950
+                ${isActive ? "text-white" : "text-white/75 hover:text-white hover:bg-white/5"}`}
+            >
+              <nav.icon className="h-5 w-5 shrink-0" aria-hidden="true" />
+              {/* Label shows from small tablets up; phones get icon-only, but screen readers always hear it */}
+              <span className="sr-only sm:not-sr-only">{nav.label}</span>
+              <span
+                aria-hidden="true"
+                className={`pointer-events-none absolute inset-x-3 -bottom-0.5 h-[3px] rounded-full bg-gradient-to-r from-purple-500 to-cyan-500 transition-opacity duration-200
+                  ${isActive ? "opacity-100" : "opacity-0 group-hover:opacity-40"}`}
+              />
+            </Link>
+          )
+        })}
+      </nav>
     </>
   )
 }

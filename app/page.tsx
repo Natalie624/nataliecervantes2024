@@ -27,10 +27,10 @@ export default function Home() {
             Resources
           </Link>
           <Link
-            href="/my-skills"
+            href="/ai-playbook"
             className="rounded-[20px] group bg-blue-500 px-5 py-3 text-lg text-white max-w-[200px] w-full flex items-center justify-center"
           >
-            Skills
+            AI Playbook
           </Link>
           <CalendlyButton
             label="Book a Call"
@@ -72,10 +72,10 @@ export default function Home() {
                 Resources
               </Link>
               <Link
-                href="/my-skills"
+                href="/ai-playbook"
                 className="rounded-[20px] group bg-blue-500 hover:bg-blue-400 px-4 py-2 text-base text-white min-w-[140px] flex items-center justify-center"
               >
-                Skills
+                AI Playbook
               </Link>
               <CalendlyButton
                 label="Book a Call"
