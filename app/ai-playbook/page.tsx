@@ -10,7 +10,22 @@ const title = 'AI Playbook: Automating the Brain of Product Management | Natalie
 export const metadata: Metadata = {
   title,
   description: playbookIntro.description,
-  openGraph: { title, description: playbookIntro.description, url: '/ai-playbook', siteName: 'Natalie Cervantes', type: 'website' },
+  openGraph: {
+    title,
+    description: playbookIntro.description,
+    url: '/ai-playbook',
+    siteName: 'Natalie Cervantes',
+    type: 'website',
+    // A page-level openGraph replaces the site's, so point at the shared preview image (app/opengraph-image.jpg).
+    images: [
+      {
+        url: '/opengraph-image.jpg',
+        width: 1200,
+        height: 630,
+        alt: 'Natalie Cervantes, Product Leadership for the AI Era. Technical Product Leader, AI Platforms.',
+      },
+    ],
+  },
 };
 
 export default function AIPlaybookPage() {
