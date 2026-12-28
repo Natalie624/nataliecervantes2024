@@ -11,7 +11,7 @@ There is no CMS: all content lives in this repo and is edited here (often by Cla
 | Homepage sections below the hero | `content/home/*.md` — one file per section, shown in filename order (`01-…`, `02-…`) |
 | Privacy Policy / Terms of Service | `content/legal/privacy-policy.md`, `content/legal/terms-of-service.md` |
 | Resources page cards | `content/resources.ts`; the PDFs are in `public/resources/` |
-| Skills page carousel | `constants/index.ts` (`SkillData`) |
+| Skills page ("Automating the Brain of Product Management") | text in `content/skills.ts`; illustrations in `components/skills/ConceptGraphics.tsx` |
 | Nav links | `constants/index.ts` (`NavLinks`) |
 
 `lib/content.ts` reads the Markdown files at build time. Pages never read files directly.
