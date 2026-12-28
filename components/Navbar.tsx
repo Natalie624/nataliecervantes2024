@@ -27,10 +27,8 @@ const Navbar = () => {
         </div>
         </Link>
 
-       <div style={{right: "5%"}}
-        className="flex flex-row gap-3 items-center  w-[28px] h-[28px] bg-transparent px-10 md:px-20"
-        >
-         <Navigation />
+        <div className="ml-6 sm:ml-10 md:ml-16 flex items-center">
+          <Navigation />
         </div>
         
     </div>
