@@ -1,19 +1,11 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
-    env: {
-        CONTENTFUL_SPACE_ID: process.env.CONTENTFUL_SPACE_ID,
-        CONTENTFUL_ACCESS_TOKEN: process.env.CONTENTFUL_ACCESS_TOKEN,
-      },
-
-  images: {
-    remotePatterns: [
-      {
-        protocol: 'https',
-        hostname: 'images.ctfassets.net',
-        port: '',
-        pathname: '/**',
-      },
-    ],
+  // The blog was retired in Dec 2026. Send old links (shared posts, search results) to the homepage.
+  async redirects() {
+    return [
+      { source: '/blogs', destination: '/', permanent: true },
+      { source: '/blogs/:path*', destination: '/', permanent: true },
+    ];
   },
 };
 
