@@ -22,12 +22,6 @@ export const resources: Resource[] = [
     gradientClass: 'bg-gradient-to-r from-purple-500 to-cyan-500',
   },
   {
-    title: 'Case Study: FineTune AI',
-    description: 'PDF Guide',
-    file: '/resources/case-study-finetune-ai.pdf',
-    gradientClass: 'bg-gradient-to-r from-blue-500 to-teal-500',
-  },
-  {
     title: 'Read The Room: Decoding Your Stakeholders',
     description: 'PDF Guide',
     file: '/resources/read-the-room.pdf',
