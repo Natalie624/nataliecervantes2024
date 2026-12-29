@@ -17,13 +17,13 @@ export const resources: Resource[] = [
   },
   {
     title: 'Building a Disciplined Product Vision at Scale',
-    description: 'PDF Guide',
+    description: 'How to say no, prioritize what matters, and protect your roadmap',
     file: '/resources/disciplined-product-vision-at-scale.pdf',
     gradientClass: 'bg-gradient-to-r from-purple-500 to-cyan-500',
   },
   {
     title: 'Read The Room: Decoding Your Stakeholders',
-    description: 'PDF Guide',
+    description: 'How to welcome pushback, listen well, and uncover what people really want',
     file: '/resources/read-the-room.pdf',
     gradientClass: 'bg-gradient-to-r from-indigo-500 to-purple-500',
   },
