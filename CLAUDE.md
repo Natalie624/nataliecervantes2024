@@ -25,6 +25,8 @@ There is no CMS: all content lives in this repo and is edited here (often by Cla
 - To add a section, add a new numbered file in `content/home/`. Renumber files to reorder.
 - To add a resource: put the PDF in `public/resources/` (lowercase-hyphenated name) and add an
   entry to `content/resources.ts`. Gradient classes must be full Tailwind class names.
+- `read-the-room.pdf` is generated from `resources-src/read-the-room.html` (not published). Edit the HTML,
+  then print it to PDF with Chrome (no headers/footers) over `public/resources/read-the-room.pdf`.
 - Images: save as `.webp`, about 1600px wide max, under ~200 KB, in `public/`. Don't commit large PNGs.
 - Keep the voice: direct, plain, first person.
 - Don't name employers' internal tools or confidential projects without Natalie's say-so.
