@@ -2,30 +2,23 @@
 import { NavLinks } from '@/constants'
 import { usePathname } from 'next/navigation'
 import Link from "next/link";
-import React, { useEffect, useState } from 'react'
+import React, { useEffect, useState, useSyncExternalStore } from 'react'
 import Transition from './Transition';
 
+const noSubscribe = () => () => {}
+
 const Navigation = () => {
-    const [isRouting, setIsRouting] = useState(false)
     const path = usePathname()
-    const [prevPath, setPrevPath] = useState("/")
+    // The last page whose transition has finished. While it differs from the current page, the transition plays.
+    const [settledPath, setSettledPath] = useState("/")
+    // False in the pre-built HTML, so the transition never covers a page before the site's JavaScript has loaded.
+    const hydrated = useSyncExternalStore(noSubscribe, () => true, () => false)
+    const isRouting = hydrated && settledPath !== path
 
     useEffect(() => {
-        
-        if(prevPath !== path){
-            setIsRouting(true)
-        }
-    }, [path, prevPath])
-
-    useEffect(() => {
-        if(isRouting){
-            setPrevPath(path)
-            const timeout = setTimeout(() => {
-                setIsRouting(false)
-            }, 1200)
-
-            return() => clearTimeout(timeout)
-        }
+        if(!isRouting) return
+        const timeout = setTimeout(() => setSettledPath(path), 1200)
+        return () => clearTimeout(timeout)
     }, [isRouting, path])
 
 

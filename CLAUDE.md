@@ -35,7 +35,7 @@ There is no CMS: all content lives in this repo and is edited here (often by Cla
 
 - `npm run dev` runs the site locally at http://localhost:3000.
 - `npm run build` must pass before opening a pull request. It also regenerates the sitemap.
-- `npx tsc --noEmit` type-checks. (`npm run lint` is broken on Next 16; use `npx eslint app components lib`.)
+- `npx tsc --noEmit` type-checks. `npm run lint` checks the code with ESLint.
 - Every pull request gets a Netlify Deploy Preview. Review there before merging to `main`.
 
 ## History
