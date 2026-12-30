@@ -44,6 +44,7 @@ export default function ResourcesPage() {
                 </svg>
                 <h2 className="text-xl font-bold mb-2">{resource.title}</h2>
                 <p className="text-sm opacity-90">{resource.description}</p>
+                <p className="mt-3 text-xs font-medium opacity-90">{resource.date}</p>
               </div>
             </a>
           ))}
