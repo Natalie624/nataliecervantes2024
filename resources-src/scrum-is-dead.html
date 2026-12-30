@@ -1,0 +1,110 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>Scrum Is Dead</title>
+<meta name="author" content="Natalie Cervantes">
+<style>
+@page{size:8.5in 11in;margin:0}
+*{box-sizing:border-box;-webkit-print-color-adjust:exact}
+body{margin:0;font:11.5pt/1.5 "Helvetica Neue",Arial,sans-serif;color:#1f2937;font-variant-ligatures:none}
+.page{width:8.5in;height:11in;padding:.85in .95in .8in;position:relative;overflow:hidden;break-after:page}
+.page:last-child{break-after:auto}
+.page:before{content:"";position:absolute;left:0;top:0;width:100%;height:.14in;background:linear-gradient(90deg,#6366f1,#a855f7)}
+.foot{position:absolute;left:.95in;right:.95in;bottom:.42in;font-size:8.5pt;color:#6b7280;display:flex;justify-content:space-between}
+.body{height:9.3in}
+h1{font-size:40pt;line-height:1.05;margin:.35in 0 .12in;color:#4f46e5;letter-spacing:-.02em}
+.by{color:#6b7280;margin:0 0 .35in}
+h2{text-wrap:balance;font-size:23pt;line-height:1.15;margin:.32in 0 .14in;color:#4f46e5;letter-spacing:-.01em}
+h3{font-size:13.5pt;margin:.24in 0 .06in;color:#111827}
+.body>:first-child:not(h1){margin-top:0}
+p{margin:0 0 .12in}ul,ol{margin:0 0 .14in;padding-left:.24in}li{margin-bottom:.06in}
+</style></head><body>
+<article id="src">
+<h1>Scrum Is Dead</h1>
+<p class="by">By Natalie Cervantes</p>
+<p>If you’re a project or program manager and you’re still running sprint boards, asking your team in a daily standup what they did yesterday and what they plan to do today, and tracking developer velocity, you are now officially, my friend, stuck in the Stone Age.</p>
+<p>I say that with love, because I was right there with you.</p>
+<h2>I did everything by the book</h2>
+<p>In my last role I was brought on to lead both the product strategy and the engineering team’s delivery, and I did what I had always done. I put together a kanban board in Jira. I set up two-week sprints. I held async standups and started running sprint planning. The works.</p>
+<p>On the product side, I began fleshing out the roadmap, met with the design team and executive stakeholders to capture the true problem we were trying to solve, and created a plan to get there.</p>
+<p>Then my development team started spinning up coding agents, and it quickly became obvious that this tried-and-true way of doing things no longer worked.</p>
+<p>The first thing to go was the sprint backlog. I had it prioritized and ready, and it was promptly ignored. Agents could pick up any story that had solid requirements and clear acceptance criteria, so that’s what got built: whatever was written well enough, in whatever order it got grabbed.</p>
+<p>The second thing to go was velocity. Agents were pulling stories from Jira and writing the code in hours, not days. We went from 45 tickets a sprint to well over 200 in a matter of weeks. QA started using agents too, so testing stopped being a bottleneck.</p>
+<p>On paper, that was a fantastic velocity chart. It was also useless. It told me we were moving fast. It couldn’t tell me whether we were building the right things.</p>
+<h2>The board was friction, and then it was fiction</h2>
+<p>So why in the world was I still asking the team to move tickets from In Progress to In Review to Done?</p>
+<p>Those columns made sense when ticket implementation was done by human developers. Once an agent picked up a ticket, it moved through those phases so fast that tracking them was pointless. By the time anyone dragged the card, the work was finished.</p>
+<p>The real progress was happening, and visible, in our CI/CD pipeline. Ticket picked up, coded, merge request submitted, checks passed, code reviewed by QA agents, pushed to production. All of that happened in GitLab. None of it happened in Jira.</p>
+<p>Which meant I had zero insight into the progress of our own tickets. I was managing the product and its delivery from a system where delivery no longer happened, and it quickly became untenable.</p>
+<p>There was not one big moment when I realized this. There were many, and they kept coming:</p>
+<ul>
+<li>Tickets shipped before anyone had moved them.</li>
+<li>Agents created their own tickets in the middle of development, and those tickets were on the board and headed for implementation before I knew what they were.</li>
+<li>Agents wrote tickets from Figma designs that Product hadn’t signed off on yet.</li>
+<li>Agents left comments so long and so hard to read that finding the one thing I needed in a ticket became a major headache.</li>
+</ul>
+<p>Work I had never seen, based on designs nobody had approved, was lining up to be built. The board wasn’t just failing to show me what was going on. It had become a chaotic mess of features with missing requirements and specifications, and development kept getting blocked by open product questions.</p>
+<p>Here’s an example. We were building a legal research platform. You’d run a search, click a result, and get a preview of the case. Inside that preview were tiles that read “Won” and “Lost.”</p>
+<p>So I asked the obvious question: how do you decide a case was won or lost? The law is rarely that tidy. A court can side with you on one claim and against you on another, or send the whole thing back to a lower court. Won by whom? Lost on what? And where did these tiles even come from?</p>
+<p>The answer was that they had been vibe coded. AI generated a design that looked plausible, an agent read that design and treated it as a requirement, and the tiles got built. Nobody could explain what they were supposed to do for the user.</p>
+<p>No one had made a bad decision. No one had made a decision at all. It went from one AI to another and came out the other end as a feature, and nothing on the board told me that.</p>
+<p>Once we realized what had happened, we sent the tiles back to be fixed. But we caught them after they were built, and that’s the wrong end of the process to be asking what something is for.</p>
+<h2>The bottleneck had moved, and it was me</h2>
+<p>Here’s what I began to realize. Sprints, story points, standups and velocity all exist to manage one scarce resource: <em>engineering time</em>. You plan two weeks at a time because developers can only build so much in two weeks, and you want them building the right things.</p>
+<p>Agents broke that assumption. They can build almost anything you specify clearly. What’s scarce now is <strong>the clear specification</strong>, <strong>the decision behind it</strong>, and <strong>a human with the time to review</strong> what comes out the other end.</p>
+<p>In other words, the slow part was Product. Half-written stories, UAT findings, stakeholder asks and open questions were piling up faster than one PM could sort through them by hand. And when Product couldn’t keep up, the agents didn’t wait. They built whatever was written down, whether or not anyone had decided it should exist.</p>
+<h2>Enter the AI Product Playbook</h2>
+<p>Jira was dead as a place to manage work. What it had become was a bucket agents grabbed specs from. So why not lean into that? Let Jira be the bucket, and put all the effort into what goes in it.</p>
+<p>That was the start of the AI Product Playbook, an effort I began in partnership with my engineering team. The idea was simple. Everything we knew and had decided about the product lived in one place that the entire team, agents included, could read. AI did the drafting, researching and checking. I made the decisions.</p>
+<p>I started with two documents. The first was an end-state vision: the whole product, who it served, the principles behind it, and a list of what we had deliberately decided <em>not</em> to build, so nobody, human or agent, would keep proposing it again. The second was a spec for a system of <strong>PM agents</strong> that would do for Product what the coding agents had done for Engineering.</p>
+<h3>Horizons instead of sprints</h3>
+<p>The vision doc also proposed a replacement for the roadmap: stop sorting work by date, and sort it by how certain you are about it.</p>
+<ul>
+<li><strong>Horizon 1: ready to execute.</strong> Specified well enough that one agent can build it and another can test it.</li>
+<li><strong>Horizon 2: shaping.</strong> The architecture and data decisions. If a new feature will affect the core architecture (database systems, data model, APIs), it gets the time it needs for clear, intentional requirements before any agent picks it up. Agents copy whatever foundation you give them, so a weak pattern here can break your system.</li>
+<li><strong>Horizon 3: bets.</strong> Problems worth solving, each with a hypothesis, a success metric, and the conditions under which we’d kill it. These are ideas that need more investigation and research, so no solutions yet.</li>
+</ul>
+<p>Work would move inward only by passing a gate, and every gate is a human decision. A sprint asks, “What can we fit in the next two weeks?” A gate asks, “<strong><em>Do we know enough to build this?</em></strong>” When building is cheap, the second question is the one that matters.</p>
+<h3>What we actually built</h3>
+<p>The full system I designed had nine agents. We started with five skills, where it hurt most, with the intention of building out the rest. I built them with Claude Code and shipped them through the same review and CI process that our engineers used.</p>
+<p><strong>A living PRD.</strong> Requirements had been spread across PRDs, meeting notes, Figma and hundreds of Jira tickets, and they contradicted each other. In the living PRD, each requirement, decision and story became a small record with a source, a status and a history. We had 874 of them. You could ask “what did we decide about this?” and get an answer with a citation.</p>
+<p><strong>Bulk decision-making.</strong> I had 326 unconfirmed requirements to work through. For the last 81, AI agents researched each one in parallel and laid them out on a single review page, where I confirmed, rewrote or cut them. The whole set took only a few hours, spread over four days. I left 60 open on purpose, because an honest “we don’t know yet” is better than a guess an agent will happily build.</p>
+<p><strong>Answers for engineering.</strong> A skill read the open product questions sitting in Jira tickets, drafted answers from the living PRD, and posted the ones I approved. One run worked through 83 questions. Many of them overlapped, so it took only 31 answers to cover them, and those were back on the tickets the same day.</p>
+<p><strong>Design checks.</strong> Another skill compared the Figma designs with confirmed product rules and flagged where they disagreed, before an agent could faithfully build the wrong one.</p>
+<p><strong>Discovery to Jira.</strong> A raw idea or signal, whether from meeting notes, user feedback or stakeholder input, became a story in one standard format. I approved it, and the Jira ticket was created automatically, linked to its epic, and placed in a “ready for dev” bucket the coding agents pulled from.</p>
+<p>Notice what’s missing: a ranked backlog. We removed it altogether. Ranking stories makes sense when you have to choose what a limited team works on next. Agents can work on anything right away, so Jira simply became a bucket of fully fleshed-out story specs, all ready for implementation. Any order came from just two things: what the business needed or had strategically decided to ship at that time, and technical dependencies, which the coding agents could sequence themselves. The only question left for me was whether a story belonged in the bucket at all.</p>
+<p>None of these skills wrote to the PRD or to Jira without my approval. After watching tickets appear on the board that I’d never seen, I wasn’t going to build it any other way. That rule is why the team could trust what came out.</p>
+<h2>So what does a PM do all day?</h2>
+<p>Decide.</p>
+<p>I didn’t chase status, because the pipeline already had it. I didn’t write every story from scratch, because a draft was waiting for me. My time went to approvals, tradeoffs, and the bets that needed a real conversation.</p>
+<p>The numbers worth watching change too. In place of velocity, these are the ones I built into the design:</p>
+<ul>
+<li><strong>Decision latency:</strong> how long does work sit waiting on a human?</li>
+<li><strong>Ready buffer:</strong> how much approved work is available for agents to pull? My target was one and a half to two times what the team got through in a week.</li>
+<li><strong>Rework rate:</strong> how much of what we shipped had to be reopened or redone?</li>
+<li><strong>Outcome hit rate:</strong> did the thing we built do what we said it would? And did it provide value to our users?</li>
+</ul>
+<p>Most of these measured me, not the developers. That was uncomfortable, and it was also the point.</p>
+<h2>Where to start</h2>
+<p>If your team is already using coding agents and your board feels like the chaos I described above, start here:</p>
+<ol>
+<li><strong>Look at where work really gets tracked.</strong> If it’s your pipeline, get your status from there and stop asking people to move cards.</li>
+<li><strong>Find what’s waiting on you.</strong> Count the open questions, unapproved stories and undecided requirements. That’s your real backlog.</li>
+<li><strong>Write down what you’ve decided, with sources, in a place agents can read.</strong> Include what you’ve decided not to do.</li>
+<li><strong>Automate the drafting and keep the approval.</strong> Let AI do the research and the first version. You make the call.</li>
+</ol>
+<p>Scrum was a good answer to a problem we used to have: too much to build and not enough hands to build it. We have the hands now. What’s scarce is judgment.</p>
+<p>So cancel the standup. Automate the PM brain. Keep the decisions.</p>
+</article>
+<script>
+// Flows the article above into letter-size pages. Headings and lead-in lines (ending in ":") stay with what follows.
+const src=document.getElementById('src'),blocks=[...src.children],pages=[];let body;
+function add(){const s=document.createElement('section');s.className='page';s.innerHTML='<div class="body"></div><div class="foot"><span></span><span></span></div>';
+document.body.append(s);pages.push(s);body=s.firstChild;}
+const sticky=e=>/^H[1-3]$/.test(e.tagName)||(e.tagName==='P'&&e.textContent.trim().endsWith(':'));
+const full=()=>body.lastElementChild.getBoundingClientRect().bottom>body.getBoundingClientRect().bottom;
+add();
+for(const b of blocks){body.append(b);if(!full())continue;
+const move=[b];let p=b.previousElementSibling;while(p&&sticky(p)){move.unshift(p);p=p.previousElementSibling;}
+add();body.append(...move);}
+src.remove();
+pages.forEach((s,i)=>{const[a,n]=s.querySelectorAll('.foot span');a.textContent=i===0||i===pages.length-1?'© 2026 Natalie Cervantes':'Scrum Is Dead';n.textContent=i+1;});
+</script>
+</body></html>
