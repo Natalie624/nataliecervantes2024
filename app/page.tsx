@@ -41,11 +41,11 @@ export default function Home() {
         {/* Natalie image — also absolute inside hero */}
         <div className="absolute bottom-20 left-5 md:bottom-30 md:right-10 md:left-auto z-[15]">
           <Image
-            src="/nc-homepage-image.png"
-            alt="natalie"
+            src="/natalie-hero.webp"
+            alt="Natalie Cervantes"
             width={480}
             height={480}
-            className="w-[150px] h-auto sm:w-[180px] md:w-[250px] md:h-auto lg:w-[420px]"
+            className="rounded-full w-[150px] h-auto sm:w-[180px] md:w-[250px] md:h-auto lg:w-[420px]"
           />
         </div>
 
