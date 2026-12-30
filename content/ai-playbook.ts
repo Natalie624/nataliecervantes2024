@@ -39,7 +39,7 @@ export const playbookSteps: PlaybookStep[] = [
   {
     graphic: 'roadmap',
     title: 'Prioritize and roadmap',
-    body: 'Approved work is ranked against business goals and turned into a roadmap, and a backlog that’s ready to build.',
+    body: 'Approved work is checked against business goals and sorted by how certain we are about it. What’s ready to build goes straight to the agents.',
   },
   {
     graphic: 'agents',

@@ -10,6 +10,12 @@ export type Resource = {
 
 export const resources: Resource[] = [
   {
+    title: 'Scrum Is Dead',
+    description: 'How to lead product when AI agents write the code',
+    file: '/resources/scrum-is-dead.pdf',
+    gradientClass: 'bg-gradient-to-r from-blue-500 to-teal-500',
+  },
+  {
     title: 'The AI Product-Market Disconnect',
     description: 'How to build AI products people actually need',
     file: '/resources/product-market-disconnect.pdf',
